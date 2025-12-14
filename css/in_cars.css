@@ -1,0 +1,55 @@
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+  display: inline-block;
+}
+.btn-print {
+  background-color: #28a745;
+  color: white;
+}
+.btn-print:hover {
+  background-color: #218838;
+}
+.btn-remove {
+  background-color: #dc3545;
+  color: white;
+  margin-left: 8px;
+}
+.btn-remove:hover {
+  background-color: #c82333;
+}
+.styled-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  font-size: 15px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.styled-table thead tr {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+.styled-table tbody tr:hover {
+  background-color: #e1f0ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
